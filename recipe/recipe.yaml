@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.4.1"
+  version: "0.4.2"
 
 package:
   name: mom6_forge
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/m/mom6_forge/mom6_forge-${{ version }}.tar.gz
-  sha256: 5ba496f37cef846dec9f971edf62d8af48f769b25cb1f189db061933acac4a3b
+  sha256: beca9b5c58b02d639768d73da007009a8625013416881ad0952014e3bfcff364
 
 build:
   number: 0
